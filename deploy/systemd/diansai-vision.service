@@ -1,0 +1,19 @@
+[Unit]
+Description=DianSai vision runtime
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=pi
+Group=pi
+WorkingDirectory=/home/pi/Desktop/Dian_sai/26DianSai
+ExecStart=/usr/bin/python3 /home/pi/Desktop/Dian_sai/26DianSai/main.py
+Restart=on-failure
+RestartSec=3
+KillSignal=SIGINT
+TimeoutStopSec=15
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

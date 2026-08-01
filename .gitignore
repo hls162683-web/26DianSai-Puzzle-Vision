@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+artifacts/
+logs/
+output_unknown/
+_codex_backups/
+.codex-backups/
